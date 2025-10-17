@@ -1,0 +1,67 @@
+# FastAPI and core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+
+# Authentication and security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+bcrypt==4.1.2
+
+# HTTP client
+httpx==0.26.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Logging
+python-json-logger==2.0.7
+
+# Data validation
+email-validator==2.1.0.post1
+
+# Date/time utilities
+python-dateutil==2.8.2
+
+# CORS
+starlette==0.35.1
+
+# Production server
+gunicorn==21.2.0
+
+# Redis (for caching and session management)
+redis==5.0.1
+hiredis==2.3.2
+
+# Testing (optional but recommended)
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+
+# Code quality (optional but recommended)
+black==24.1.1
+isort==5.13.2
+flake8==7.0.0
+mypy==1.8.0
+pylint==3.0.3
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.6
+
+# Monitoring and observability (optional)
+prometheus-client==0.19.0
+opentelemetry-api==1.22.0
+opentelemetry-sdk==1.22.0
+
+# AWS SDK (if using AWS services)
+boto3==1.34.28
+botocore==1.34.28
+
